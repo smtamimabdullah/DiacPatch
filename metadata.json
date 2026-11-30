@@ -1,0 +1,6 @@
+{
+  "name": "DiacPatch",
+  "description": "DiacPatch real-time optical health monitoring, on-device AI glucose prediction, and automated emergency alert system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
